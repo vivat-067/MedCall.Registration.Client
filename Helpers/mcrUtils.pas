@@ -105,14 +105,14 @@ end;
 
 function WebMapAPIKey:string;
 var
-  LPath: string;
+  Path: string;
 begin
   Result :='';
 
-  LPath := ExtractFilePath(ParamStr(0)) + 'WebMapAPI.key';
+  Path := ExtractFilePath(ParamStr(0)) + 'WebMapAPI.key';
 
-  if FileExists(LPath) then
-    Result := TFile.ReadAllText(LPath);
+  if FileExists(Path) then
+    Result := TFile.ReadAllText(Path);
 
 end;
 
